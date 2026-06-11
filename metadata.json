@@ -1,0 +1,8 @@
+{
+  "name": "nonoba project",
+  "description": "Strategic business plan presentation for Cafe nonoba with interactive charts and timeline",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
