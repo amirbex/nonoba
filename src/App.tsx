@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import {
   Monitor, Megaphone, Users, Lightbulb, Compass, Clipboard, Star,
   TrendingDown, TrendingUp, BarChart2, Award, Truck, UserCheck, User,
-  Menu, X
+  Menu, X, Download
 } from 'lucide-react';
 
 const iconMap: Record<string, React.ElementType> = {
@@ -72,7 +72,7 @@ export default function App() {
       <header className="sticky top-0 bg-bg-cream/90 backdrop-blur-md z-40 border-b border-bg-ivory">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img src="./logo.png" alt="Nonoba Cafe Bakery Logo" className="h-14 object-contain" />
+            <img src="/nonoba.png" alt="Nonoba Cafe Bakery Logo" className="h-14 object-contain" />
           </div>
           <div className="hidden lg:flex items-center gap-2">
              {navLinks.map((link) => (
@@ -344,6 +344,17 @@ export default function App() {
                  </span>
                  <div className="text-7xl font-black mb-4 tracking-tighter drop-shadow-xl text-white">{presentationData.financials.items[0].value}</div>
                  <div className="text-2xl font-medium text-white/90 mb-12">{presentationData.financials.items[0].suffix}</div>
+                 
+                 <div className="w-full border-t border-white/10 pt-8 mt-auto">
+                    <a 
+                      href="/pre-contract.pdf"
+                      download
+                      className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-secondary-500 text-white font-bold hover:bg-secondary-700 transition-colors shadow-lg shadow-black/20"
+                    >
+                      <Download className="w-5 h-5" />
+                      دانلود پیش‌قرارداد
+                    </a>
+                 </div>
               </div>
            </div>
         </div>
